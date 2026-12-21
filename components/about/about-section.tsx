@@ -29,10 +29,6 @@ export function AboutSection() {
           </div>
         </div>
 
-        <p><strong>Achievement:</strong> Champions, INQUEST 2025 Quiz Competition, St. Paul’s Girls’ School.</p>
-        <p><strong>Societies:</strong> ICT, Science, Aeronautical, Sinhala Oratory &amp; Debating, School Quiz Club.</p>
-        <p><strong>Sports and games:</strong> Hockey, Swimming, Chess.</p>
-
         {/* Education & Experience Details */}
         <div className="background-grid">
           <div className="edu-col">
