@@ -2,7 +2,7 @@
 
 :root {
   /* Color System Tokens */
-  --color-bg: #0d0d0d;
+  --color-bg: #000000;
   --color-surface: #141414;
   --color-surface-hover: #1c1c1c;
   --color-surface-raised: #1f1f1e;
@@ -12,8 +12,8 @@
   --color-border: rgba(255, 255, 255, 0.10);
   --color-border-subtle: rgba(255, 255, 255, 0.06);
   --color-border-hover: rgba(255, 255, 255, 0.22);
-  --color-accent: #d8dc59;
-  --color-accent-bg: rgba(216, 220, 89, 0.10);
+  --color-accent: #8aa8ff;
+  --color-accent-bg: rgba(59, 91, 219, 0.10);
 
   /* Legacy Aliases */
   --ink: var(--color-bg);
@@ -123,14 +123,14 @@ a {
 
 .btn--primary {
   background-color: var(--color-accent);
-  color: #0d0d0d;
+  color: #000000;
   font-weight: 600;
   border: 1px solid var(--color-accent);
 }
 
 .btn--primary:hover {
-  background-color: #e4e870;
-  border-color: #e4e870;
+  background-color: #2a4cb3;
+  border-color: #2a4cb3;
 }
 
 .btn--secondary {
@@ -308,8 +308,8 @@ a {
   gap: 10px;
   padding: 6px 14px;
   border-radius: var(--radius-full);
-  background: rgba(216, 220, 89, 0.08);
-  border: 1px solid rgba(216, 220, 89, 0.25);
+  background: rgba(59, 91, 219, 0.08);
+  border: 1px solid rgba(59, 91, 219, 0.25);
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.04em;
@@ -322,7 +322,7 @@ a {
   height: 7px;
   border-radius: 50%;
   background-color: var(--color-accent);
-  box-shadow: 0 0 8px rgba(216, 220, 89, 0.6);
+  box-shadow: 0 0 8px rgba(59, 91, 219, 0.6);
 }
 
 .hero-title {
@@ -429,8 +429,8 @@ a {
   font-size: 11px;
   color: var(--color-accent);
   letter-spacing: 0.05em;
-  background: rgba(216, 220, 89, 0.08);
-  border: 1px solid rgba(216, 220, 89, 0.25);
+  background: rgba(59, 91, 219, 0.08);
+  border: 1px solid rgba(59, 91, 219, 0.25);
   padding: 2px 8px;
   border-radius: var(--radius-sm);
 }
@@ -515,7 +515,7 @@ a {
 
 .project-image {
   position: relative;
-  background: #181c17;
+  background: #0b1020;
 }
 
 .project-image img {
@@ -532,7 +532,7 @@ a {
   justify-content: space-between;
   padding: 24px;
   aspect-ratio: 9 / 16;
-  background: #181c17;
+  background: #0b1020;
   color: var(--color-text-primary);
   font-family: var(--font-mono);
 }
@@ -906,7 +906,7 @@ a {
   font-family: var(--font-mono);
   font-size: 10px;
   color: var(--color-accent);
-  background: rgba(216, 220, 89, 0.08);
+  background: rgba(59, 91, 219, 0.08);
   padding: 1px 6px;
   border-radius: var(--radius-sm);
 }
@@ -997,8 +997,8 @@ a {
   font-family: var(--font-mono);
   font-size: 11px;
   color: var(--color-accent);
-  background: rgba(216, 220, 89, 0.08);
-  border: 1px solid rgba(216, 220, 89, 0.25);
+  background: rgba(59, 91, 219, 0.08);
+  border: 1px solid rgba(59, 91, 219, 0.25);
   padding: 1px 7px;
   border-radius: var(--radius-sm);
 }
@@ -1090,7 +1090,7 @@ a {
 
 .contact-card--primary {
   background: #141413;
-  border-color: rgba(216, 220, 89, 0.25);
+  border-color: rgba(59, 91, 219, 0.25);
 }
 
 .contact-card-label {
@@ -1453,3 +1453,16 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+.btn--primary{background:#1e3a8a;border-color:#3b5bdb;color:#fff}
+.btn--primary:hover{background:#2a4cb3;border-color:#8aa8ff}
+.project-visual-wrapper{display:none}
+.project-preview-card{grid-template-columns:1fr}
+.project-title{font-size:1.5rem}
+.game{text-align:center}
+.game-board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:340px;margin:20px auto}
+.game-cell{aspect-ratio:1;font-size:2.2rem;background:#0b1020;border:1px solid #1e3a8a;border-radius:8px;cursor:pointer}
+.bug-hint{position:fixed;z-index:30;top:22%;left:0;background:none;border:0;font-size:3rem;opacity:.35;filter:saturate(.4);cursor:pointer;animation:fly 22s linear infinite}
+.bug-hint:hover,.bug-hint:focus-visible{animation-play-state:paused}
+@keyframes fly{0%{transform:translate(-10vw,0) rotate(90deg)}25%{transform:translate(28vw,12vh) rotate(110deg)}50%{transform:translate(52vw,-6vh) rotate(70deg)}75%{transform:translate(76vw,18vh) rotate(115deg)}100%{transform:translate(105vw,4vh) rotate(90deg)}}
+@media (prefers-reduced-motion:reduce){.bug-hint{animation:none;top:auto;left:auto;right:16px;bottom:16px}}

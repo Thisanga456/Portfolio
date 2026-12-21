@@ -16,7 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "Thisanga Senithu — Software Developer",
-  description: "The portfolio of Thisanga Senithu, an IT student and aspiring software developer.",
+  description: "The portfolio of Thisanga Senithu, an IT student and trainee software engineer.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

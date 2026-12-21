@@ -7,8 +7,8 @@ export function SelectedWork() {
     <section className="selected-work" id="work" aria-labelledby="selected-work-title">
       <div className="section-container">
         <header className="work-header">
-          <p className="section-label">FEATURED WORK</p>
-          <h2 id="selected-work-title">Built to solve real problems.</h2>
+          <p className="section-label">PROJECTS</p>
+          <h2 id="selected-work-title">Things I have built.</h2>
           <p className="work-intro">
             Focused on building complete digital products with real technical constraints, from architecture to working software.
           </p>

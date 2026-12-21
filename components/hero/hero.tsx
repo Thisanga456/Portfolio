@@ -6,7 +6,7 @@ export function Hero() {
       <div className="hero-container">
         <div className="hero-status">
           <span className="status-indicator" aria-hidden="true" />
-          <span>{personal.location} · Available for Projects &amp; Internships</span>
+          <span>{personal.location} · Available for small website projects</span>
         </div>
 
         <h1 id="hero-title" className="hero-title">
@@ -14,7 +14,7 @@ export function Hero() {
         </h1>
 
         <p className="hero-role">
-          IT Student &amp; Aspiring Software Developer
+          Trainee Software Engineer &amp; IT Student
         </p>
 
         <p className="hero-bio">
@@ -30,6 +30,8 @@ export function Hero() {
           <a href="#about" className="btn btn--secondary">
             <span>About Me</span>
           </a>
+          <a href="/resume.pdf" target="_blank" className="btn btn--secondary">View CV</a>
+          <a href="/resume.pdf" download="Thisanga_Senithu_CV.pdf" className="btn btn--secondary">Download CV</a>
           {personal.socialLinks.github && (
             <a
               href={personal.socialLinks.github}
