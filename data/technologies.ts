@@ -28,6 +28,7 @@ export const technologies: readonly TechCategory[] = [
   {
     category: "BACKEND",
     items: [
+      { name: "PHP", context: "Server-side web development", relatedTo: [] },
       {
         name: "Python",
         context: "Backend services, data handling & AI integration",
@@ -47,7 +48,9 @@ export const technologies: readonly TechCategory[] = [
   },
   {
     category: "DATABASE",
+
     items: [
+      { name: "MySQL", context: "Relational databases", relatedTo: [] },
       {
         name: "Supabase",
         context: "Auth, cloud storage and real-time backend",

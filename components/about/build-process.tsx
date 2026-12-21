@@ -1,39 +1,8 @@
 const steps = [
-  {
-    num: "01",
-    label: "PROBLEM",
-    desc: "Identify what is broken or missing. Start with a real question worth answering.",
-  },
-  {
-    num: "02",
-    label: "RESEARCH",
-    desc: "Study existing tools and user workflows. Understand the space before writing code.",
-  },
-  {
-    num: "03",
-    label: "IDEA",
-    desc: "Define the core MVP scope. Shape the solution around practical constraints.",
-  },
-  {
-    num: "04",
-    label: "DESIGN",
-    desc: "Map the architecture, data models, and screen flows before opening the editor.",
-  },
-  {
-    num: "05",
-    label: "BUILD",
-    desc: "Write clean, modular code. Iterate quickly and test edge cases early.",
-  },
-  {
-    num: "06",
-    label: "TEST",
-    desc: "Validate on real devices and with real data to find what breaks.",
-  },
-  {
-    num: "07",
-    label: "SHIP",
-    desc: "Put the software into the hands of real users and learn from feedback.",
-  },
+  { num: "01", label: "UNDERSTAND", desc: "Find the real problem and how people handle it today." },
+  { num: "02", label: "DESIGN", desc: "Plan the screens and data around a small first version." },
+  { num: "03", label: "BUILD", desc: "Write clean code and test it with real data." },
+  { num: "04", label: "SHIP", desc: "Release it, listen to users and improve." },
 ] as const;
 
 export function BuildProcess() {

@@ -25,7 +25,7 @@ export function ContactSection() {
             Have a project, opportunity, or just want to connect?
           </h2>
           <p className="contact-intro">
-            I&apos;m currently open to software development internships, junior roles, and interesting project collaborations. Feel free to reach out directly.
+            I&apos;m currently taking on small website projects and interesting collaborations. Feel free to reach out directly.
           </p>
         </div>
 

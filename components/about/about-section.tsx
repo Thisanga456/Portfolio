@@ -15,7 +15,7 @@ export function AboutSection() {
 
           <div className="about-story-col">
             <p className="lead-paragraph">
-              I&apos;m an IT student and aspiring developer based in Sri Lanka, focused on mobile application development, backend systems, and modern web software.
+              I&apos;m an IT student and trainee software engineer based in Sri Lanka, focused on mobile application development, backend systems, and modern web software.
             </p>
             <p>
               I learn best by building real projects from scratch. Rather than relying solely on tutorials, I like taking everyday problems, figuring out the architecture needed, and turning ideas into working, usable software.
@@ -24,10 +24,14 @@ export function AboutSection() {
               My recent work includes <strong>EkataYan</strong>, a native Android group travel app built with Kotlin, Flask, and Supabase that was recognized as 1st Runner-Up at the IIT InfoSchol Demo Day, as well as <strong>LearnIT</strong>, an educational platform for school students.
             </p>
             <p>
-              Right now, I&apos;m continuing to deepen my skills across native Android architecture, REST API design, and databases, while actively looking for software development internships and project collaborations.
+              Right now, I&apos;m continuing to deepen my skills across native Android architecture, REST API design, and databases, and taking on small website projects.
             </p>
           </div>
         </div>
+
+        <p><strong>Achievement:</strong> Champions, INQUEST 2025 Quiz Competition, St. Paul’s Girls’ School.</p>
+        <p><strong>Societies:</strong> ICT, Science, Aeronautical, Sinhala Oratory &amp; Debating, School Quiz Club.</p>
+        <p><strong>Sports and games:</strong> Hockey, Swimming, Chess.</p>
 
         {/* Education & Experience Details */}
         <div className="background-grid">
@@ -55,20 +59,6 @@ export function AboutSection() {
                   <p className="edu-institution">
                     {edu.institution} — {edu.location}
                   </p>
-
-                  <div className="edu-subjects-block">
-                    <ul
-                      className="edu-subject-chips"
-                      aria-label={`Subjects for ${edu.qualification}`}
-                    >
-                      {edu.subjects.map((sub) => (
-                        <li key={sub.name} className="edu-chip">
-                          <span className="sub-name">{sub.name}</span>
-                          <span className="sub-grade">{sub.grade}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
                 </div>
               ))}
             </div>
