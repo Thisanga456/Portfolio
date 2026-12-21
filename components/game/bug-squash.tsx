@@ -12,7 +12,7 @@ export function BugSquash() {
   const playing = time > 0;
 
   useEffect(() => {
-    const wait = setTimeout(() => setReleased(true), 15000);
+    const wait = setTimeout(() => setReleased(true), 8000);
     return () => clearTimeout(wait);
   }, []);
   const move = () => setBug((b) => (b + 1 + Math.floor(Math.random() * 8)) % 9);
