@@ -29,10 +29,6 @@ export function AboutSection() {
           </div>
         </div>
 
-        <p><strong>Achievement:</strong> Champions, INQUEST 2025 Quiz Competition, St. Paul’s Girls’ School.</p>
-        <p><strong>Societies:</strong> ICT, Science, Aeronautical, Sinhala Oratory &amp; Debating, School Quiz Club.</p>
-        <p><strong>Sports and games:</strong> Hockey, Swimming, Chess.</p>
-
         {/* Education & Experience Details */}
         <div className="background-grid">
           <div className="edu-col">
@@ -79,6 +75,23 @@ export function AboutSection() {
               ))}
             </div>
           </div>
+        </div>
+        {/* Achievements and activities */}
+        <div className="mt-16 grid gap-10 border-t border-[var(--color-border)] pt-12 md:grid-cols-3">
+          {[
+            { title: "Achievement", items: ["Champions, INQUEST 2025 Quiz Competition, St. Paul’s Girls’ School"] },
+            { title: "Societies", items: ["ICT", "Science", "Aeronautical", "Sinhala Oratory & Debating", "School Quiz Club"] },
+            { title: "Sports and games", items: ["Hockey", "Swimming", "Chess"] },
+          ].map((group) => (
+            <div key={group.title}>
+              <h3 className="mb-4 text-lg font-semibold">{group.title}</h3>
+              <ul className="space-y-2 leading-relaxed text-[var(--color-text-secondary)]">
+                {group.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </div>
     </section>
